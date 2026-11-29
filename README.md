@@ -527,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/santhosh-kumar-s2005/leetcode/tree/master/1267-count-servers-that-communicate) |
 | [1722-minimize-hamming-distance-after-swap-operations](https://github.com/santhosh-kumar-s2005/leetcode/tree/master/1722-minimize-hamming-distance-after-swap-operations) |
+| [2076-process-restricted-friend-requests](https://github.com/santhosh-kumar-s2005/leetcode/tree/master/2076-process-restricted-friend-requests) |
 ## Backtracking
 |  |
 | ------- |
@@ -625,6 +626,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0997-find-the-town-judge](https://github.com/santhosh-kumar-s2005/leetcode/tree/master/0997-find-the-town-judge) |
+| [2076-process-restricted-friend-requests](https://github.com/santhosh-kumar-s2005/leetcode/tree/master/2076-process-restricted-friend-requests) |
 ## Bucket Sort
 |  |
 | ------- |
